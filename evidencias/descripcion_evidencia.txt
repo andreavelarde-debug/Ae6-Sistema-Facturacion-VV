@@ -1,0 +1,8 @@
+EVIDENCIA: ejecución de las pruebas JUnit 5 de RF08
+Entorno: Google Colab (ejecución efectuada por la estudiante)
+Fecha de ejecución: 2026-12-08 (según captura)
+Comando: mvn test
+Clase de prueba: edu.uees.facturacion.ValidacionVentaTest
+Salida observada en captura: Tests run: 5, Failures: 0, Errors: 0, Skipped: 0; BUILD SUCCESS
+Captura fuente: archivo de captura proporcionado por la estudiante en el chat.
+Advertencia: esta transcripción NO es un archivo generado por Surefire; el reporte original puede obtenerse de target/surefire-reports/ desde Colab.
